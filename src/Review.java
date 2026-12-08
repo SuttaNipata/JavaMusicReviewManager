@@ -1,5 +1,3 @@
-import java.util.Scanner;
-
 public class Review{
     private double rating;
     private String comment;

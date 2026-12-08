@@ -1,5 +1,6 @@
 public class Main {
     public static void main(String[] args) {
+        //테스트 코드들은 제미나이가 짰습니다.
         SongManagement manager = new SongManagement();
 
         Song s1 = new Song("Nights", "Frank Ocean", Genre.RNB);
