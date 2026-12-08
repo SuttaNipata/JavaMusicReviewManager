@@ -13,10 +13,11 @@ public class Song {
         return genre;
     }
     public Song(String musicName, String artist, Genre genre){
-        this.musicName = musicName;
-        this.artist = artist;
-        this.genre = genre;
+            this.musicName = musicName;
+            this.artist = artist;
+            this.genre = genre;
     }
+
     @Override
     public String toString() {
         return "제목: " + musicName + " | 아티스트: " + artist + " | 장르: " + genre;
